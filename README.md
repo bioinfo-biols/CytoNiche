@@ -2,9 +2,7 @@
 
 CytoNiche learns expression-neighborhood relationships from single-cell-resolution
 spatial references and generates complementary cell identity and predicted niche
-embeddings for dissociated single-cell transcriptomes. Query inference requires
-gene expression alone. Predicted niches do not directly reconstruct physical
-positions or identify observed neighbors of query cells.
+embeddings for dissociated single-cell transcriptomes. 
 
 ## Installation
 

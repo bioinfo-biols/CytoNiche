@@ -3,6 +3,7 @@
 CytoNiche learns expression-neighborhood relationships from single-cell-resolution
 spatial references and generates complementary cell identity and predicted niche
 embeddings for dissociated single-cell transcriptomes. 
+![Uploading image.png…]()
 
 ## Installation
 

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "CytoNiche"
+version = "0.1.1"
+description = "Spatial-reference learning of single-cell identity and niche representations"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Kun Pang"}]
+dependencies = ["numpy", "pandas", "scipy", "anndata", "scanpy", "scikit-learn", "scikit-misc", "torch", "torch-geometric", "numba", "loguru", "tqdm"]
+
+[project.optional-dependencies]
+faiss = ["faiss-cpu"]
+large-data = ["harmony-pytorch"]
+
+[tool.setuptools.packages.find]
+include = ["CytoNiche*"]

@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+.ipynb_checkpoints/
+data/
+cyto/
+niche/
+outputs/
+*.h5ad
+*.pt
+*.pkl
+*.npy
+.env
+.DS_Store

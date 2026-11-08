@@ -99,13 +99,4 @@ is a deterministic autoencoder in this implementation.
 python -m unittest discover -s tests -p "test_*.py"
 ```
 
-See VALIDATION.md for the checks actually performed. No biological data, pretrained
-weights or manuscript files are included.
 
-## Attribution and licensing
-
-Some preprocessing and MNN utilities are adapted from DECIPHER; see
-THIRD_PARTY_NOTICES.md. A project license has not yet been selected. This archive
-does not grant an open-source license, and upstream notices must be finalized
-before public distribution. Do not invent manuscript citation metadata; add the
-published citation or preprint when available.

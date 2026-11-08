@@ -92,19 +92,6 @@ tests/            GAT cache and graph-independence regression checks
 Historical class names are preserved for compatibility. Despite its name, `scVAE`
 is a deterministic autoencoder in this implementation.
 
-## Current limitations
-
-- The example is intended for sufficiently large datasets and has not been
-  validated end-to-end in this packaged environment. Inference and training can
-  materialize dense matrices on the selected device; plan for sufficient RAM/VRAM.
-- BatchNorm requires training batches of at least two cells, including the final
-  mini-batch. The example does not automatically handle singleton final batches.
-- Existing work directories are loaded with `recover=True`; use fresh directories
-  for different data/configurations. This does not resume optimizer state.
-- Existing model loading does not explicitly map CUDA checkpoints to CPU.
-- The example executes training if imported; run it as a script rather than
-  importing `CytoNiche.example` in application code.
-- Do not load untrusted checkpoint/pickle files.
 
 ## Tests
 
